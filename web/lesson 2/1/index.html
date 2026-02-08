@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="container">
+        <form id="create-cards">
+            <input type="text" placeholder="Title" id="title" required>
+            <input type="text" placeholder="Auhor" id="author" required>
+            <button type="submit"> Submit</button>
+        </form>
+    
+        <div id="div">
+            <h1>Books:</h1>
+            <div id="cards-div">
+                <div class="card">
+                    <ul>
+                        <li>To Kill a Mockingbird</li>
+                        <li>Harper Lee</li>
+                    </ul>
+                    <button class="delete-btn">Delete</button>
+                </div>
+                <div class="card">
+                    <ul>
+                        <li>1984</li>
+                        <li>George Orwell</li>
+                    </ul>
+                    <button class="delete-btn">Delete</button>
+                </div>
+                <div class="card">
+                    <ul>
+                        <li>The Great Gatsby</li>
+                        <li>F. Scott Fitzgerald</li>
+                    </ul>
+                    <button class="delete-btn">Delete</button>
+                </div>
+                <div class="card">
+                    <ul>
+                        <li>Pride and Prejudice</li>
+                        <li>Jane Austen</li>
+                    </ul>
+                    <button class="delete-btn">Delete</button>
+                </div>
+                <div class="card">
+                    <ul>
+                        <li>The Hobbit</li>
+                        <li>J. R. R. Tolkien</li>
+                    </ul>
+                    <button class="delete-btn">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

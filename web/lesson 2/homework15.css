@@ -1,0 +1,134 @@
+.search-input {
+    border: 2px solid rgb(230, 230, 230);
+    border-radius: 10px;
+    padding: 5px;
+    outline: none;
+    padding-left: 40px;
+  }
+  
+  .search-svg {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 5px;
+    width: 36px;
+  }
+  
+  .btn-log {
+    background-color: #005895;
+    color: white;
+    border: 0;
+    padding: 8px 25px;
+    border-radius: 10px;
+    transition: all 0.25s ease-in-out;
+  }
+  
+  .btn-log:hover {
+    background-color: #0966a8;
+    transform: scale(1.1);
+  }
+  
+  section {
+    margin: 10px 50px;
+  }
+  
+  .carousel-container {
+    border-radius: 20px;
+  }
+  
+  .carousel-container img {
+    border-radius: 20px;
+    height: 600px;
+    object-fit: cover;
+  }
+  
+  .card-item {
+    width: 280px;
+  }
+  
+  .card-img {
+    height: 300px;
+  }
+  
+  .card-img img {
+    height: 100%;
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+  
+  .card-info {
+    padding: 10px 5px;
+  }
+  
+  .card-info p,
+  .card-info h6 {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .category-container {
+    margin: 10px 50px;
+  }
+  
+  .category-container .title {
+    width: 100%;
+    max-width: 360px;
+  }
+  
+  .category-container .items {
+    max-width: 960px;
+  }
+  
+  .category-container .category-item {
+    width: 220px;
+    border: 2px solid rgb(199, 199, 199);
+    border-radius: 10px;
+    padding: 12px 10px !important;
+  }
+  
+  .category-container .category-item img {
+    width: 38px;
+  }
+  
+  .category-container .category-item img svg {
+    color: red;
+  }
+  
+  .parent {
+      margin: 30px 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+  }
+  
+  .div1 {
+    grid-area: 1 / 1 / 4 / 2;
+    max-height: 600px;
+  }
+  .div2 {
+    grid-area: 1 / 2 / 2 / 4;
+    max-height: 200px;
+  }
+  .div3 {
+    grid-area: 2 / 2 / 4 / 4;
+    max-height: calc(400px - 10px);
+  }
+  
+  .div1 img, .div2 img, .div3 img {
+      object-fit: cover;
+      border-radius: 20px;
+  } 
+.idkbeach{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.idkbeach img{
+  border-radius: 10px;
+  width:500px ;
+}

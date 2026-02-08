@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>შეკვეთა - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>TechStore</h1>
+            <nav>
+                <a href="index.html">მთავარი</a>
+                <a href="products.html">პროდუქტები</a>
+                <a href="contact.html">კონტაქტი</a>
+                <a href="cart.html">კალათა</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="checkout-container">
+                <div class="checkout-steps">
+                    <div class="step active" data-step="1">
+                        <span class="step-number">1</span>
+                        <span class="step-title">მისამართი</span>
+                    </div>
+                    <div class="step" data-step="2">
+                        <span class="step-number">2</span>
+                        <span class="step-title">გადახდა</span>
+                    </div>
+                    <div class="step" data-step="3">
+                        <span class="step-number">3</span>
+                        <span class="step-title">დადასტურება</span>
+                    </div>
+                </div>
+                
+                <div class="checkout-content">
+                    <div class="checkout-main">
+                        <!-- Step 1: Address -->
+                        <div class="checkout-step active" id="address-step">
+                            <h2>მიწოდების მისამართი</h2>
+                            <form id="address-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="first-name">სახელი:</label>
+                                        <input type="text" id="first-name" name="firstName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="last-name">გვარი:</label>
+                                        <input type="text" id="last-name" name="lastName" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">ელ-ფოსტა:</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone">ტელეფონი:</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="address">მისამართი:</label>
+                                    <textarea id="address" name="address" rows="3" required></textarea>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="city">ქალაქი:</label>
+                                        <input type="text" id="city" name="city" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="zip-code">საფოსტო კოდი:</label>
+                                        <input type="text" id="zip-code" name="zipCode" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="delivery-method">მიწოდების მეთოდი:</label>
+                                    <select id="delivery-method" name="deliveryMethod" required>
+                                        <option value="standard">სტანდარტული (3-5 დღე) - უფასო</option>
+                                        <option value="express">სწრაფი (1-2 დღე) - 15₾</option>
+                                        <option value="same-day">იმავე დღეს - 25₾</option>
+                                    </select>
+                                </div>
+                                
+                                <button type="button" onclick="nextStep()" class="next-btn">შემდეგი ნაბიჯი</button>
+                            </form>
+                        </div>
+                        
+                        <!-- Step 2: Payment -->
+                        <div class="checkout-step" id="payment-step">
+                            <h2>გადახდის მეთოდი</h2>
+                            <form id="payment-form">
+                                <div class="payment-methods">
+                                    <div class="payment-method">
+                                        <input type="radio" id="card" name="paymentMethod" value="card" checked>
+                                        <label for="card">
+                                            <span class="payment-icon">💳</span>
+                                            ბანკის ბარათი
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="payment-method">
+                                        <input type="radio" id="cash" name="paymentMethod" value="cash">
+                                        <label for="cash">
+                                            <span class="payment-icon">💰</span>
+                                            ნაღდი ფული მიწოდებისას
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div id="card-details" class="card-details">
+                                    <div class="form-group">
+                                        <label for="card-number">ბარათის ნომერი:</label>
+                                        <input type="text" id="card-number" name="cardNumber" placeholder="1234 5678 9012 3456">
+                                    </div>
+                                    
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="expiry-date">ვადის გასვლის თარიღი:</label>
+                                            <input type="text" id="expiry-date" name="expiryDate" placeholder="MM/YY">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="cvv">CVV:</label>
+                                            <input type="text" id="cvv" name="cvv" placeholder="123">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="cardholder-name">ბარათის მფლობელის სახელი:</label>
+                                        <input type="text" id="cardholder-name" name="cardholderName">
+                                    </div>
+                                </div>
+                                
+                                <div class="step-buttons">
+                                    <button type="button" onclick="prevStep()" class="prev-btn">უკან</button>
+                                    <button type="button" onclick="nextStep()" class="next-btn">შემდეგი ნაბიჯი</button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Step 3: Confirmation -->
+                        <div class="checkout-step" id="confirmation-step">
+                            <h2>შეკვეთის დადასტურება</h2>
+                            <div class="order-summary">
+                                <h3>შეკვეთის დეტალები</h3>
+                                <div id="order-items"></div>
+                                <div class="order-totals">
+                                    <div class="total-line">
+                                        <span>პროდუქტები:</span>
+                                        <span id="subtotal">0₾</span>
+                                    </div>
+                                    <div class="total-line">
+                                        <span>მიწოდება:</span>
+                                        <span id="delivery-cost">0₾</span>
+                                    </div>
+                                    <div class="total-line total">
+                                        <span>სულ:</span>
+                                        <span id="final-total">0₾</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="step-buttons">
+                                <button type="button" onclick="prevStep()" class="prev-btn">უკან</button>
+                                <button type="button" onclick="placeOrder()" class="place-order-btn">შეკვეთის განხორციელება</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="checkout-sidebar">
+                        <div class="order-summary-card">
+                            <h3>შეკვეთის შინაარსი</h3>
+                            <div id="sidebar-items"></div>
+                            <div class="summary-totals">
+                                <div class="total-line">
+                                    <span>პროდუქტები:</span>
+                                    <span id="sidebar-subtotal">0₾</span>
+                                </div>
+                                <div class="total-line">
+                                    <span>მიწოდება:</span>
+                                    <span id="sidebar-delivery">0₾</span>
+                                </div>
+                                <div class="total-line total">
+                                    <span>სულ:</span>
+                                    <span id="sidebar-total">0₾</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 TechStore. ყველა უფლება დაცულია.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="cart.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>

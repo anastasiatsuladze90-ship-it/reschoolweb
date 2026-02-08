@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  margin: auto;
+  background-color: #c8c8c8;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+#cards-div .card {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.card .name {
+  font-weight: bold;
+  color: #555;
+}
+
+.card button {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+form input{
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  background: #e91e63;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card {
+    border-radius: 25px;
+    background-color:white;
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>პროდუქტები - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>TechStore</h1>
+            <nav>
+                <a href="index.html">მთავარი</a>
+                <a href="products.html" class="active">პროდუქტები</a>
+                <a href="contact.html">კონტაქტი</a>
+                <a href="cart.html">კალათა <span class="cart-count" id="header-cart-count"></span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>ყველა პროდუქტი</h2>
+            
+            <!-- Search and Sort Bar -->
+            <div class="search-container">
+                <input type="text" id="search-input" class="search-bar" placeholder="პროდუქტების ძიება...">
+                <select id="sort-select" class="sort-dropdown">
+                    <option value="default">დახარისხება</option>
+                    <option value="price-low">ფასი: ნაკლები</option>
+                    <option value="price-high">ფასი: მეტი</option>
+                    <option value="name-asc">სახელი: A-Z</option>
+                    <option value="name-desc">სახელი: Z-A</option>
+                </select>
+            </div>
+            
+            <div class="products-container">
+                <!-- Filter Sidebar -->
+                <div class="filter-sidebar">
+                    <button class="filter-toggle" onclick="toggleFilterSidebar()">ფილტრები</button>
+                    
+                    <div class="filter-group">
+                        <h3>კატეგორია</h3>
+                        <select id="category-filter">
+                            <option value="all">ყველა კატეგორია</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h3>ბრენდი</h3>
+                        <select id="brand-filter">
+                            <option value="all">ყველა ბრენდი</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h3>ფასის დიაპაზონი</h3>
+                        <div id="price-range-display">0₾ - 2500₾</div>
+                        <input type="range" id="min-price" min="0" max="2500" value="0">
+                        <input type="range" id="max-price" min="0" max="2500" value="2500">
+                    </div>
+                    
+                    <button id="clear-filters" class="clear-filters-btn">ფილტრების გასუფთავება</button>
+                </div>
+                
+                <!-- Products Grid -->
+                <div class="products-main">
+                    <div class="results-info">
+                        <span id="results-count">0 პროდუქტი ნაპოვნია</span>
+                    </div>
+                    
+                    <div class="products" id="products">
+                        <!-- Products will be loaded here -->
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mobile Overlay -->
+            <div class="overlay" onclick="closeFilterSidebar()"></div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 TechStore. ყველა უფლება დაცულია.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="cart.js"></script>
+    <script src="products.js"></script>
+</body>
+</html>

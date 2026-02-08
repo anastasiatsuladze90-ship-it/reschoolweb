@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>კალათა - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>TechStore</h1>
+            <nav>
+                <a href="index.html">მთავარი</a>
+                <a href="products.html">პროდუქტები</a>
+                <a href="contact.html">კონტაქტი</a>
+                <a href="cart.html" class="active">კალათა</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>კალათა</h2>
+            
+            <div id="cart-content">
+                <div id="cart-items"></div>
+                <div id="cart-summary">
+                    <div class="cart-total">
+                        <p>სულ: <span id="total">0₾</span></p>
+                        <button onclick="proceedToCheckout()" id="checkout-btn" class="checkout-btn" style="display: none;">შეკვეთის გაგრძელება</button>
+                    </div>
+                    <button onclick="clearCart()" class="clear-cart-btn">კალათის გასუფთავება</button>
+                </div>
+            </div>
+            
+            <div id="empty-cart" style="display: none;">
+                <p>კალათა ცარიელია</p>
+                <a href="products.html" class="continue-shopping-btn">პროდუქტების ნახვა</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 TechStore. ყველა უფლება დაცულია.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

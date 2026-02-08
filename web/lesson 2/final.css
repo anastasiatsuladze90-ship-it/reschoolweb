@@ -1,0 +1,27 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+#letter {
+  font-size: 50px;
+  margin: 20px;
+}
+
+#score {
+  font-size: 24px;
+  color: green;
+}
+
+#timer {
+  font-size: 24px;
+  color: red;
+}
+
+.correct {
+  background-color: lightgreen;
+}
+
+.wrong {
+  background-color: lightcoral;
+}
